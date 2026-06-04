@@ -2,9 +2,9 @@
 
 class Account
 {
-    private string $number;
-    private string $type;
-    private float $balance;
+    protected string $number;
+    protected string $type;
+    protected float $balance;
 
     public function __construct(string $number, string $type, float $balance)
     {
